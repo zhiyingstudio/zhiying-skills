@@ -2,13 +2,18 @@
 
 本文件记录 `zhiying-skills` 的公开版本变化。格式参考 Keep a Changelog；项目遵循语义化版本号思路。
 
-## [Unreleased]
+## [1.0.0] - 2026-12-14
 
 ### Added
 
-- 贡献指南 `CONTRIBUTING.md`。
-- Bug Report、Feature Request 与 Pull Request 模板。
+- 首次整理后的公开基线版本：20 个免费 Agent 技能 + 5 个专家包，采用 MIT License。
+- 贡献指南 `CONTRIBUTING.md`、更新记录 `CHANGELOG.md`、Bug/Feature/PR 模板。
 - README 维护信息、贡献指南和变更日志入口。
+- `.gitignore`，忽略 Python 缓存、`node_modules`、环境变量文件和系统临时文件。
+
+### Notes
+
+- 本次标签标记公开文档、元数据和协作流程基线；外部采用数据仍处于早期阶段。
 
 ## 2026-09-29
 
