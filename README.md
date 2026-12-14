@@ -66,6 +66,15 @@
 | [newmedia-growth-operator](experts/newmedia-growth-operator) | 新媒体增长操盘手：逆向拆解爆款逻辑 |
 | [security-audit-team](experts/security-audit-team) | 安全审计四角色团队：后端、前端、基础设施分域审查 |
 
+## 🛠 维护与贡献
+
+本仓库由 Gong Shuai（[@zhiyingstudio](https://github.com/zhiyingstudio)）作为主要维护者持续整理，负责技能元数据、文档、示例脚本、版本记录和兼容性说明。
+
+- 贡献流程与目录约定：[CONTRIBUTING.md](CONTRIBUTING.md)
+- 更新记录：[CHANGELOG.md](CHANGELOG.md)
+- 问题反馈：请在 GitHub Issues 中说明技能名称、使用工具、复现步骤和必要日志
+- 贡献内容默认遵循 [MIT License](LICENSE) 开源
+
 ## 🚀 快速开始
 
 ```bash
@@ -102,6 +111,8 @@ cp -R zhiying-skills/skills/zhiying-resume-optimizer ~/.agents/skills/
 ## 🔗 相关链接
 
 - 作者主页：[github.com/zhiyingstudio](https://github.com/zhiyingstudio)
+- 贡献指南：[CONTRIBUTING.md](CONTRIBUTING.md)
+- 更新记录：[CHANGELOG.md](CHANGELOG.md)
 - 个人官网：https://gongshuai.me
 - AI智库官网：https://ai-zhiku.com
 
